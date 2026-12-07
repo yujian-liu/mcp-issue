@@ -1,0 +1,53 @@
+{
+  "experiment_id": "rq5",
+  "frameworks": {
+    "fastmcp": {
+      "repository": "PrefectHQ/fastmcp",
+      "link_entry_url": "https://gofastmcp.com/docs/getting-started/welcome",
+      "index_urls": {
+        "v2": "https://gofastmcp.com/llms.txt",
+        "v3": "https://gofastmcp.com/llms.txt",
+        "current": "https://gofastmcp.com/llms.txt"
+      },
+      "current_doc_major": 4,
+      "allowed_doc_hosts": ["gofastmcp.com"]
+    },
+    "python-sdk": {
+      "repository": "modelcontextprotocol/python-sdk",
+      "link_entry_url": "https://py.sdk.modelcontextprotocol.io/",
+      "index_urls": {
+        "v1": "https://py.sdk.modelcontextprotocol.io/v1/llms.txt",
+        "current": "https://py.sdk.modelcontextprotocol.io/llms.txt"
+      },
+      "allowed_doc_hosts": ["py.sdk.modelcontextprotocol.io"]
+    },
+    "typescript-sdk": {
+      "repository": "modelcontextprotocol/typescript-sdk",
+      "link_entry_url": "https://ts.sdk.modelcontextprotocol.io/v2/",
+      "index_urls": {
+        "v1": "https://ts.sdk.modelcontextprotocol.io/sitemap.xml",
+        "v2": "https://ts.sdk.modelcontextprotocol.io/v2/llms.txt"
+      },
+      "index_formats": {"v1": "sitemap_xml", "v2": "llms_txt"},
+      "allowed_doc_hosts": ["ts.sdk.modelcontextprotocol.io"]
+    }
+  },
+  "index_last_checked": "2026-11-10",
+  "version_policy": "preserve_explicit_else_extract_from_issue_body_evidence",
+  "document_content_policy": "full_extracted_text_without_truncation",
+  "mcpfix_limits": {
+    "max_hypotheses": 3,
+    "max_pages_per_hypothesis": 3,
+    "max_direct_pages": 1,
+    "max_followup_rounds": 1,
+    "max_followup_pages_per_issue": 3,
+    "final_solutions_per_issue": 1
+  },
+  "evaluation": {
+    "mode": "human_only",
+    "criterion": "agreement_with_reference_solution_in_issue_comments",
+    "references_available_to_generation": false,
+    "execute_generated_code": false
+  },
+  "persistent_knowledge_base": false
+}
